@@ -30,6 +30,7 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
 ## Tech Stack
 
 <p align="left">
+  <img src="https://img.shields.io/badge/Binary-111111?style=for-the-badge&logo=gnu&logoColor=00FF88" alt="Binary" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
@@ -65,7 +66,6 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
   <img src="https://img.shields.io/badge/RAG-4A5568?style=for-the-badge&logo=database&logoColor=white" alt="RAG" />
   <img src="https://img.shields.io/badge/AI_Agents-6B21A8?style=for-the-badge&logo=robot&logoColor=white" alt="AI Agents" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/yanrevenge-000000?style=for-the-badge&logo=kalilinux&logoColor=red" alt="yanrevenge" />
   <img src="https://img.shields.io/badge/Kali_Linux-557C93?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
