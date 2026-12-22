@@ -1,6 +1,6 @@
 # Halo, saya Adrian Wira Wicaksana 👋
 
-![Banner](./Banner.png)
+![Banner](./Banner.webp)
 
 ## **Software Engineer Enthusiast**
 
