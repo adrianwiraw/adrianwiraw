@@ -27,12 +27,6 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
 
 ---
 
-## Statistik Bahasa Pemrograman
-
-![Statistik bahasa pemrograman berdasarkan repo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adrianwiraw&theme=default)
-
----
-
 ## Tech Stack
 
 <p align="left">
@@ -71,6 +65,12 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
+
+---
+
+## Statistik Bahasa Pemrograman
+
+![Statistik bahasa pemrograman berdasarkan repo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adrianwiraw&theme=default)
 
 ---
 
