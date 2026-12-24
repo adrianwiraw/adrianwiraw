@@ -1,4 +1,4 @@
-# Halo, saya Adrian Wira Wicaksana 👋 test pair
+# Halo, saya Adrian Wira Wicaksana 👋 test pairs
 
 ![Banner](./Image.webp)
 
