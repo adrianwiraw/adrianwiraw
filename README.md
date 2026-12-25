@@ -2,7 +2,7 @@
 
 ![Banner](./Image.webp)
 
-## **Software Engineer / Developer Enthusiast**
+## **Software Engineer / Developer Intern**
 
 Software Engineer Enthusiats yang berfokus dalam mengembangkan dan membangun berbagai jenis perangkat lunak, mulai dari aplikasi web modern, internet of things (iot), aplikasi seluler (mobile), *tool* keamanan siber, hingga integrasi solusi Kecerdasan Buatan (AI).
 
