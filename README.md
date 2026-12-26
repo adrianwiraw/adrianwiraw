@@ -105,10 +105,10 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
 
 <p align="center">
  <a href="https://github.com/adrianwiraw">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=adrianwiraw&show_icons=true&theme=tokyonight" />
-      <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=adrianwiraw&show_icons=true&theme=default" />
-    </picture>
+    <img alt="Followers" src="https://img.shields.io/github/followers/adrianwiraw?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/adrianwiraw?tab=repositories">
+    <img alt="Repos" src="https://img.shields.io/github/repo-size/adrianwiraw/adrianwiraw?style=for-the-badge" />
   </a>
   <a href="https://github.com/adrianwiraw">
     <picture>
