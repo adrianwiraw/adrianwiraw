@@ -104,10 +104,10 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
 ## Statistik GitHub
 
 <p align="center">
-  <a href="https://github.com/adrianwiraw">
+ <a href="https://github.com/adrianwiraw">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=adrianwiraw&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-      <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=adrianwiraw&show_icons=true&theme=default&include_all_commits=true&count_private=true" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=adrianwiraw&show_icons=true&theme=tokyonight" />
+      <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=adrianwiraw&show_icons=true&theme=default" />
     </picture>
   </a>
   <a href="https://github.com/adrianwiraw">
