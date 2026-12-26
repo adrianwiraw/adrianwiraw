@@ -104,12 +104,6 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
 ## Statistik GitHub
 
 <p align="center">
- <a href="https://github.com/adrianwiraw">
-    <img alt="Followers" src="https://img.shields.io/github/followers/adrianwiraw?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/adrianwiraw?tab=repositories">
-    <img alt="Repos" src="https://img.shields.io/github/repo-size/adrianwiraw/adrianwiraw?style=for-the-badge" />
-  </a>
   <a href="https://github.com/adrianwiraw">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adrianwiraw&theme=tokyonight" />
