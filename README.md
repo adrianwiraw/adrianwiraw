@@ -108,22 +108,25 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
   <img src="https://img.shields.io/badge/AWS%20Cloud-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Cloud" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 
-  <!-- 8. AI, Data Science, LLM & Modern Agentic Stack -->
-  <img src="https://shields.io" alt="NumPy" />
-  <img src="https://shields.io" alt="Pandas" />
-  <img src="https://shields.io" alt="Scikit-Learn" />
-  <img src="https://shields.io" alt="TensorFlow" />
-  <img src="https://shields.io" alt="PyTorch" />
-  <img src="https://shields.io" alt="Hugging Face" />
-  <img src="https://shields.io" alt="Transformers" />
-  <img src="https://shields.io" alt="OpenCV" />
-  <img src="https://shields.io" alt="LangChain" />
-  <img src="https://shields.io" alt="Ollama" />
-  <img src="https://shields.io" alt="ChatGPT" />
-  <img src="https://shields.io" alt="Claude" />
-  <img src="https://shields.io" alt="Gemini" />
-  <img src="https://shields.io" alt="MCP" />
-  <img src="https://shields.io" alt="AI Agents" />
+   <!-- 8. AI, Data Science, LLM & Modern Agentic Stack -->
+  <img src="NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+  <img src="TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="Transformers-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Transformers" />
+  <img src="OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="MCP-18181B?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
+  <img src="AI_Agents-6B21A8?style=for-the-badge&logo=robot&logoColor=white" alt="AI Agents" />
+  <img src="OpenAI_Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
+  <img src="Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 </p>
 
 ---
