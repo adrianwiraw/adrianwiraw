@@ -118,12 +118,12 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
   <img src="https://shields.io" alt="Transformers" />
   <img src="https://shields.io" alt="OpenCV" />
   <img src="https://shields.io" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/MCP-18181B?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
-  <img src="https://img.shields.io/badge/AI_Agents-6B21A8?style=for-the-badge&logo=robot&logoColor=white" alt="AI Agents" />
+  <img src="https://shields.io" alt="Ollama" />
+  <img src="https://shields.io" alt="ChatGPT" />
+  <img src="https://shields.io" alt="Claude" />
+  <img src="https://shields.io" alt="Gemini" />
+  <img src="https://shields.io" alt="MCP" />
+  <img src="https://shields.io" alt="AI Agents" />
 </p>
 
 ---
