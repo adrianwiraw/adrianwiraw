@@ -179,5 +179,5 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
 > `echo "Terima kasih sudah mampir! Silakan jelajahi repositori atau hubungi saya untuk kolaborasi."`
 
 <p align="center">
-  <img src="./larps-footer.svg" alt="Let's build something amazing together" width="100%" />
+  <img src="./binary-footer.svg" alt="Let's build something amazing together" width="100%" />
 </p>
