@@ -108,7 +108,16 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
   <img src="https://img.shields.io/badge/AWS%20Cloud-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Cloud" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 
-  <!-- 8. AI, LLM & Modern Agentic Stack -->
+  <!-- 8. AI, Data Science, LLM & Modern Agentic Stack -->
+  <img src="https://shields.io" alt="NumPy" />
+  <img src="https://shields.io" alt="Pandas" />
+  <img src="https://shields.io" alt="Scikit-Learn" />
+  <img src="https://shields.io" alt="TensorFlow" />
+  <img src="https://shields.io" alt="PyTorch" />
+  <img src="https://shields.io" alt="Hugging Face" />
+  <img src="https://shields.io" alt="Transformers" />
+  <img src="https://shields.io" alt="OpenCV" />
+  <img src="https://shields.io" alt="LangChain" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
   <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
