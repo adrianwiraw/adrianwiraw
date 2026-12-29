@@ -145,6 +145,10 @@ Repositori ini difokuskan pada **Keamanan Siber** — berisi pengujian *tools ex
       <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adrianwiraw&theme=tokyonight" />
       <img alt="Statistik bahasa pemrograman berdasarkan repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adrianwiraw&theme=default" />
     </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adrianwiraw&theme=tokyonight" />
+      <img alt="Statistik GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adrianwiraw&theme=default" />
+    </picture>
   </a>
 </p>
 
